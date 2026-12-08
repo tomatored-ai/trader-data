@@ -1,6 +1,13 @@
 [
   {
     "action": "NVDA",
+    "texte": "NVDA a bougé de 5 % ou plus depuis la clôture d'hier — cours 130.87 $",
+    "cours": 130.87,
+    "bourse_ouverte": false,
+    "heure": "2026-12-08T03:01:25+00:00"
+  },
+  {
+    "action": "NVDA",
     "texte": "NVDA a bougé de 5 % ou plus depuis la clôture d'hier — cours 138.81 $",
     "cours": 138.81,
     "bourse_ouverte": false,
