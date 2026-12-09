@@ -1,0 +1,2226 @@
+{
+  "actualites": [
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-09T21:39:34+00:00",
+      "source": "SEC",
+      "titre": "NVIDIA CORP filed a 8-K: director or officer change",
+      "lien": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm",
+      "etiquettes": [],
+      "important": true
+    },
+    {
+      "actions": [
+        "MSFT",
+        "NVDA"
+      ],
+      "heure": "2026-12-09T21:36:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+      "lien": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-09T21:33:23+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
+      "lien": "https://finance.yahoo.com/m/f4bc51d6-645c-32fe-bf42-50f0d6660b08/bitcoin-pares-surge-on-fed.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-09T21:29:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Strategy, Coinbase stocks rally on Google's new research",
+      "lien": "https://www.thestreet.com/crypto/markets/strategy-coinbase-stocks-rally-on-googles-new-research?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA"
+      ],
+      "heure": "2026-12-09T21:24:03+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
+      "lien": "https://finance.yahoo.com/video/deirdre-bosa-on-what-the-feds-25-bps-hike-means-for-ai-stocks-212403622.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T21:13:30+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Meta Platforms (META) Moves Deeper Into AI Coding Tools",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-moves-deeper-211330219.html?.tsrc=rss",
+      "etiquettes": [
+        "rachat/fusion"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-09T21:12:15+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Bank of America Sees 8% Net Interest Income Growth in 2026, Faster Gains in 2027",
+      "lien": "https://www.marketbeat.com/instant-alerts/event-bank-of-america-sees-8-net-interest-income-growth-in-2026-faster-gains-in-2027-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "etiquettes": [
+        "résultats",
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "PEP"
+      ],
+      "heure": "2026-12-09T21:12:04+00:00",
+      "source": "Yahoo Finance",
+      "titre": "PepsiCo Stock And 2 Consumer Staples Picks For Higher Rates",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/pepsico-stock-2-consumer-staples-211204728.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MSFT"
+      ],
+      "heure": "2026-12-09T21:11:18+00:00",
+      "source": "SEC",
+      "titre": "MICROSOFT CORP filed a 8-K: shareholder vote results",
+      "lien": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/0001193125-26-492053-index.htm",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "MCD"
+      ],
+      "heure": "2026-12-09T21:07:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "MCD Stock’s Recovery Still Has Room to Run",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/mcd-stock-recovery-still-room-210700043.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats",
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:56:10+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Update: US Equity Indexes Drop as Fed Guides to Policy Tightening Next Year, Investors Await Nvidia's Regulatory Filing",
+      "lien": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-drop-fed-205610573.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MSFT"
+      ],
+      "heure": "2026-12-09T20:54:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "WeFetch AI Corp. Tops 100M in Monthly AI Agent Traffic",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/wefetch-ai-corp-tops-100m-205400433.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "GOOGL"
+      ],
+      "heure": "2026-12-09T20:50:27+00:00",
+      "source": "Yahoo Finance",
+      "titre": "$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324",
+      "lien": "https://www.tikr.com/blog/1000-in-amazon-10-years-ago-is-worth-6859-today-1000-in-the-sp-500-just-3324?ref=yahoofinance&tlnk=yf-261209-5wv2wpfg&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-09T20:50:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Bank of America vs. Goldman Sachs: Which Bank Stock Is a Better Buy for 2027?",
+      "lien": "https://www.fool.com/coverage/better-buy/2026/12/09/bank-of-america-vs-goldman-sachs-which-bank-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:50:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027",
+      "lien": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-nvidia-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:50:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+      "lien": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:50:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Prediction: This Will Be Anthropic's Stock Price by the End of 2027",
+      "lien": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-anthropic-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:50:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Rubio Distances Himself From Nvidia Scandal",
+      "lien": "https://finance.yahoo.com/video/rubio-distances-himself-nvidia-scandal-205000491.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ",
+        "KO",
+        "PG"
+      ],
+      "heure": "2026-12-09T20:46:36+00:00",
+      "source": "Yahoo Finance",
+      "titre": "She’ll Inherit $400,000 From Her Mother at 60. Here’s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
+      "lien": "https://247wallst.com/personal-finance/2026/12/09/shell-inherit-400000-from-her-mother-at-60-heres-the-monthly-dividend-paycheck-it-can-add-without-touching-the-principal/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL",
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:42:39+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Cathie Wood makes a surprising shift from Nvidia to AMD",
+      "lien": "https://finance.yahoo.com/technology/articles/cathie-wood-makes-surprising-shift-204239804.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:42:21+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Lisa Su Makes Bold Move in AMD's Battle With Nvidia",
+      "lien": "https://finance.yahoo.com/technology/articles/lisa-su-makes-bold-move-204221706.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-09T20:42:06+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Google makes a bold move in the quantum computing race",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/google-makes-bold-move-quantum-204206028.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL",
+        "MSFT",
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:42:04+00:00",
+      "source": "Yahoo Finance",
+      "titre": "HSBC Sees Major Stock Market Shift Heading Into 2027",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-major-stock-market-204204028.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-09T20:41:55+00:00",
+      "source": "Yahoo Finance",
+      "titre": "A $2 Billion Reason Why Apple Stock In Focus Today",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/2-billion-reason-why-apple-204155747.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:41:50+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Citi Makes Surprising $270 Call on Oracle Stock",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/citi-makes-surprising-270-call-204150631.html?.tsrc=rss",
+      "etiquettes": [
+        "analystes"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:41:47+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Dear Investors, Oracle Stock Could Swing 15% Next Monday",
+      "lien": "https://finance.yahoo.com/markets/options/articles/dear-investors-oracle-stock-could-204147644.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:41:22+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Sector Update: Tech Stocks Mixed Late Afternoon",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-mixed-afternoon-204122504.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-09T20:39:48+00:00",
+      "source": "Yahoo Finance",
+      "titre": "What Just Happened To Target Stock This Year?",
+      "lien": "https://www.trefis.com/stock/tgt/articles/632374/what-just-happened-to-target-stock-this-year/2026-12-09?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:37:46+00:00",
+      "source": "Yahoo Finance",
+      "titre": "How Nvidia's chips move across the world",
+      "lien": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-09T20:36:38+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Tech Insiders Are Dumping Billions: Inside the 5 Biggest Executive Stock Sales of December 2026",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/tech-insiders-dumping-billions-inside-203638224.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL",
+        "META",
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:35:53+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-09T20:30:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Jim Cramer sounds alarm on cryptography threats",
+      "lien": "https://www.thestreet.com/crypto/markets/jim-cramer-sounds-alarm-on-cryptography-threats?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MSFT"
+      ],
+      "heure": "2026-12-09T20:30:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Correction: Power Apps for Manufacturers: Custom Shop-Floor Apps Built Inside Microsoft 365",
+      "lien": "https://finance.yahoo.com/technology/articles/correction-power-apps-manufacturers-custom-203000494.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-09T20:23:47+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
+      "lien": "https://finance.yahoo.com/m/3dbbc58f-1497-3517-8869-74d975493775/panic%3F-not-exactly.-wall.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO"
+      ],
+      "heure": "2026-12-09T20:15:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Board of Directors of The Coca-Cola Company Elects New Officer",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/board-directors-coca-cola-company-201500400.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "META"
+      ],
+      "heure": "2026-12-09T20:11:36+00:00",
+      "source": "Yahoo Finance",
+      "titre": "What Check Point Software Technologies (CHKP)'s Board Appointment Means For Shareholders",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/check-point-software-technologies-chkp-201136383.html?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T20:05:46+00:00",
+      "source": "Yahoo Finance",
+      "titre": "The Market Still Doesn’t Give Meta Credit for Muse, Says Morgan Stanley. Bank of America Estimates 5.85 Million Daily Users",
+      "lien": "https://www.tikr.com/blog/the-market-still-doesnt-give-meta-credit-for-muse-says-morgan-stanley-bank-of-america-estimates-5-85-million-daily-users?ref=yahoofinance&tlnk=yf-261209-vvmr5hvc&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-09T19:56:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Prediction: This Will Be Alphabet's Stock Price by the End of 2027",
+      "lien": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-alphabet-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO"
+      ],
+      "heure": "2026-12-09T19:56:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Here's How Much Income $10,000 in Coca-Cola Stock Pays Each Year",
+      "lien": "https://www.fool.com/investing/2026/12/09/here-s-how-much-income-usd10-000-in-coca-cola-stock-pays-each-year/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-09T19:55:32+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Rivian Just Lost Nearly $800 Million in Market Value in a Day Despite Unveiling a Robotaxi Built for Uber. Here’s What It Means for a 65-Year-Old With $100,000 in Rivian",
+      "lien": "https://247wallst.com/investing/2026/12/09/rivian-just-lost-nearly-800-million-in-market-value-in-a-day-despite-unveiling-a-robotaxi-built-for-uber-heres-what-it-means-for-a-65-year-old-with-100000-in-rivian/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL",
+        "MSFT"
+      ],
+      "heure": "2026-12-09T19:48:45+00:00",
+      "source": "Yahoo Finance",
+      "titre": "What Is Zoom No Longer Telling You?",
+      "lien": "https://www.trefis.com/stock/zm/articles/632457/what-is-zoom-no-longer-telling-you/2026-12-09?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MSFT"
+      ],
+      "heure": "2026-12-09T19:43:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Certinia Named a Leader in IDC MarketScape for Worldwide Professional Services Automation (PSA) Agents",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/certinia-named-leader-idc-marketscape-194300284.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MSFT"
+      ],
+      "heure": "2026-12-09T19:31:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Why Is IBM Stock Going Up?",
+      "lien": "https://www.trefis.com/stock/ibm/articles/632548/why-is-ibm-stock-going-up/2026-12-09?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-09T19:30:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Google Confirms Strategy To Reinvent Search Ad Experience For AI Era",
+      "lien": "https://www.mediapost.com/publications/article/419984/google-sets-out-to-reinvent-search-ad-experience.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-09T19:30:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Outage reports hit Cloudflare as bitcoin fans troll the company",
+      "lien": "https://finance.yahoo.com/video/outage-reports-hit-cloudflare-bitcoin-193000315.html?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants",
+        "risque"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-09T19:27:16+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Michael Platt’s BlueCrest Reported More Than 300 Positions Worth About $2.8 Billion. Here’s Why Options Make That Number Misleading.",
+      "lien": "https://247wallst.com/investing/2026/12/09/michael-platts-bluecrest-reported-more-than-300-positions-worth-about-2-8-billion-heres-why-options-make-that-number-misleading/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "GOOGL",
+        "MSFT"
+      ],
+      "heure": "2026-12-09T19:23:08+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
+      "lien": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-09T19:22:07+00:00",
+      "source": "Yahoo Finance",
+      "titre": "“Our Patience May Be Tested”: Why One Dividend Manager Is Buying Nike Stock at $35",
+      "lien": "https://247wallst.com/investing/2026/12/09/our-patience-may-be-tested-why-one-dividend-manager-is-buying-nike-stock-at-35/?.tsrc=rss",
+      "etiquettes": [
+        "résultats",
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-09T19:20:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Not Tesla. Not Alphabet. This Is the Robotaxi Stock I'd Buy for 2030.",
+      "lien": "https://www.fool.com/investing/2026/12/09/not-tesla-not-alphabet-this-is-the-robotaxi-stock-id-buy-for-2030/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-09T19:15:59+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Netflix Trades at 17x Forward Earnings. Is It a Buy Before 2027?",
+      "lien": "https://www.tikr.com/blog/netflix-trades-at-17x-forward-earnings-is-it-a-buy-before-2027?ref=yahoofinance&tlnk=yf-261209-c7c6v44j&.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO"
+      ],
+      "heure": "2026-12-09T19:15:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/howard-g-buffett-rejoin-board-191500379.html?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-09T19:05:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
+      "lien": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-09T19:01:31+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Forget Diversification: Dev Kantesaria Bets Billions on Just These 5 “Compounding Machines”",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/forget-diversification-dev-kantesaria-bets-190131115.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-09T19:01:04+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Amazon Stock Is Down 9% From Its High. Here's the Price at Which I'd Buy.",
+      "lien": "https://www.fool.com/investing/2026/12/09/amazon-stock-is-down-9-from-its-high-here-s-the-price-at-which-i-d-buy/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "GOOGL",
+        "MSFT"
+      ],
+      "heure": "2026-12-09T19:00:07+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Michael Burry Gives Big Tech ‘3 Years of Crazy’ Before the AI Spending Stops",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/michael-burry-gives-big-tech-190007643.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL",
+        "AMZN",
+        "GOOGL",
+        "MSFT"
+      ],
+      "heure": "2026-12-09T19:00:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
+      "lien": "https://www.thestreet.com/crypto/markets/bitcoin-developers-unveil-plan-b-amid-ai-quantum-fears?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T18:59:39+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Meta Stock in Spotlight as EU Court Upholds Restrictions on User Data",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-spotlight-eu-court-185939492.html?.tsrc=rss",
+      "etiquettes": [
+        "justice"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP"
+      ],
+      "heure": "2026-12-09T18:57:04+00:00",
+      "source": "Yahoo Finance",
+      "titre": "NUBURU Advances Orbit Software Platform, Targeting Q1 2027 Launch as Dual-Use Defense Opportunity Expands",
+      "lien": "https://investorshub.advfn.com/market-news/article/41590/nuburu-advances-orbit-software-platform-targeting-q1-2027-launch-as-dual-use-defense-opportunity-expands?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP"
+      ],
+      "heure": "2026-12-09T18:56:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Warren Buffett Never Touched His American Express Stock Since 1995—Here’s What $10,000 Invested 25 Years Ago Is Worth Today",
+      "lien": "https://247wallst.com/investing/2026/12/09/warren-buffett-never-touched-his-american-express-stock-since-1995-heres-what-10000-invested-25-years-ago-is-worth-today/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MCD"
+      ],
+      "heure": "2026-12-09T18:53:35+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Hershey vs. McDonald's: Which Stock Is a Better Buy for 2027?",
+      "lien": "https://www.fool.com/coverage/better-buy/2026/12/09/hershey-vs-mcdonalds-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-09T18:52:22+00:00",
+      "source": "Yahoo Finance",
+      "titre": "G Squared’s Victoria Greene Says Broadcom Needs ‘a Beat and a Raise and a Solid Raise’ Ahead of Earnings. Here’s What It Means for a 65-Year-Old With $200,000 in Broadcom",
+      "lien": "https://247wallst.com/investing/2026/12/09/g-squareds-victoria-greene-says-broadcom-needs-a-beat-and-a-raise-and-a-solid-raise-ahead-of-earnings-heres-what-it-means-for-a-65-year-old-with-200000-in-broadcom/?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-09T18:46:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Autonomous Last-Mile Delivery Market Forecast to Grow from $2.01 Billion (2026) to $6.82 Billion by 2032, Profiling Amazon, Starship Technologies, Nuro, Zipline, Wing & 27 Other Key Players",
+      "lien": "https://finance.yahoo.com/technology/articles/autonomous-last-mile-delivery-market-184600166.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats",
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "PEP"
+      ],
+      "heure": "2026-12-09T18:44:41+00:00",
+      "source": "Yahoo Finance",
+      "titre": "PepsiCo overhauls U.S. leadership and halts supply chain integration - CNBC",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/pepsico-overhauls-u-leadership-halts-184441680.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MSFT"
+      ],
+      "heure": "2026-12-09T18:35:34+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Musk Sees GPU Rents “Increase Significantly.” IREN Rented Microsoft Its Biggest Block at $9.7 Million per MW",
+      "lien": "https://www.tikr.com/blog/musk-sees-gpu-rents-increase-significantly-iren-rented-microsoft-its-biggest-block-at-9-7-million-per-mw?ref=yahoofinance&tlnk=yf-261209-84m44whp&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL",
+        "MSFT"
+      ],
+      "heure": "2026-12-09T18:35:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Hyperscale Data Center Market Forecast to Grow from $234.60 Billion (2026) to $708.83 Billion by 2032, Profiling Amazon Web Services, Microsoft, Google, Equinix, Digital Realty & 25 Other Key Players",
+      "lien": "https://finance.yahoo.com/technology/articles/hyperscale-data-center-market-forecast-183500452.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats",
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL",
+        "META"
+      ],
+      "heure": "2026-12-09T18:34:59+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Broadcom gives upbeat outlook, tops revenue and earnings estimates",
+      "lien": "https://finance.yahoo.com/markets/article/broadcom-gives-upbeat-outlook-tops-revenue-and-earnings-estimates-213922487.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-09T18:34:23+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Should You Buy Anthropic Stock Now, Or Wait?",
+      "lien": "https://www.trefis.com/stock/ant/articles/632321/should-you-buy-anthropic-stock-now-or-wait/2026-12-09?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-09T18:33:32+00:00",
+      "source": "Yahoo Finance",
+      "titre": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
+      "lien": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-faces-high-earnings-bar-says-market-strategist-seeking-clarity-on-google-nvidia-impact/cN5k5RcR9D2?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-09T18:30:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "IBM could bring forward quantum revenue by a year, says Bank of America",
+      "lien": "https://www.proactiveinvestors.com/companies/news/1103266/ibm-could-bring-forward-quantum-revenue-by-a-year-says-bank-of-america-1103266.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-09T18:25:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Prediction: This Will Be Alphabet's Stock Price at the End of 2027",
+      "lien": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-alphabets-stock-price-at-the-end-of-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T18:25:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Palantir Billionaire Peter Thiel Just Bought the iShares Semiconductor ETF (SOXX). Is It a Buy for 2027?",
+      "lien": "https://www.fool.com/investing/2026/12/09/palantir-billionaire-peter-thiel-just-bought-the-ishares-semiconductor-etf-soxx-is-it-a-buy-for-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-09T18:17:36+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html?.tsrc=rss",
+      "etiquettes": [
+        "justice"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T18:06:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Bigged Raises $1M Pre-Seed to Bring Quantitative Trading Methods to E-Commerce Social Media Advertising",
+      "lien": "https://finance.yahoo.com/media-advertising/articles/bigged-raises-1m-pre-seed-180600132.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-09T18:00:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "DoorDash can keep growing revenue and profit despite competition and margin concerns, says Bank of America",
+      "lien": "https://www.proactiveinvestors.com/companies/news/1103263/doordash-can-keep-growing-revenue-and-profit-despite-competition-and-margin-concerns-says-bank-of-america-1103263.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MSFT"
+      ],
+      "heure": "2026-12-09T17:55:44+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Microsoft Stocks Fall 2.11% After President Asks Congress to Let Government Halt AI Releases",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/microsoft-stocks-fall-2-11-175544612.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-09T17:53:30+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Chewy Is Only 3% of This Online Retail ETF. It Drove Most of the Fund’s Gain Today",
+      "lien": "https://247wallst.com/investing/etf/2026/12/09/chewy-is-only-3-of-this-online-retail-etf-it-drove-most-of-the-funds-gain-today/?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "MSFT"
+      ],
+      "heure": "2026-12-09T17:45:48+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Oracle’s $664 Billion Backlog Isn’t IOUs—$75 Billion Is Already Prepaid or Customer-Supplied",
+      "lien": "https://247wallst.com/investing/2026/12/09/oracles-664-billion-backlog-isnt-ious-75-billion-is-already-prepaid-or-customer-supplied/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-09T17:44:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Corning vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
+      "lien": "https://www.fool.com/coverage/better-buy/2026/12/09/corning-vs-honeywell-technologies-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-09T17:42:12+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Johnson & Johnson Just Raised Its Growth Target Through 2032",
+      "lien": "https://247wallst.com/investing/2026/12/09/johnson-johnson-just-raised-its-growth-target-through-2032/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T17:31:38+00:00",
+      "source": "Yahoo Finance",
+      "titre": "UK’s Competition Authority Is Investigating Meta For Blocking Rival AI Bots",
+      "lien": "https://stocktwits.com/news-articles/markets/equity/uk-watchdog-targets-meta-over-blocking-rival-ai-bots/cN5kcgFR9wD?.tsrc=rss",
+      "etiquettes": [
+        "justice"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T17:22:03+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Meta Gets Unwelcome Legal Verdict From European Court",
+      "lien": "https://finance.yahoo.com/media-advertising/articles/meta-gets-unwelcome-legal-verdict-172203569.html?.tsrc=rss",
+      "etiquettes": [
+        "justice"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-09T17:20:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Andy Jassy Calls AI a \"Once-in-a-Lifetime\" Opportunity. Is This \"Magnificent Seven\" Stock a Buy?",
+      "lien": "https://www.fool.com/investing/2026/12/09/andy-jassy-calls-ai-a-once-in-a-lifetime-opportunity-is-this-magnificent-seven-stock-a-buy/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-09T17:18:20+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Veteran Economist Drops Surprising Verdict on Nvidia Stock",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/veteran-economist-drops-surprising-verdict-171820466.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T17:12:50+00:00",
+      "source": "Yahoo Finance",
+      "titre": "The AI Boom Could Face a Fed Problem",
+      "lien": "https://finance.yahoo.com/m/15a94600-946b-31ff-a1f2-7d1b587a168e/the-ai-boom-could-face-a-fed.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MCD"
+      ],
+      "heure": "2026-12-09T17:12:45+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Chipotle Soars 6% on Bullish Bernstein Note: 2027 Outlook Could Leave Investors “Pleasantly Surprised”",
+      "lien": "https://www.tikr.com/blog/chipotle-soars-6-on-bullish-bernstein-note-2027-outlook-could-leave-investors-pleasantly-surprised?ref=yahoofinance&tlnk=yf-261209-m8f9q8q6&.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-09T17:09:34+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Bullish Trade Offers Upside Exposure To Rising Amazon Stock",
+      "lien": "https://finance.yahoo.com/m/43299ef1-fd93-3601-851c-9467b867ad20/bullish-trade-offers-upside.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-09T17:05:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Why Bank of America’s Safe Playbook Is Suddenly Looking Risky for CEO Brian Moynihan",
+      "lien": "https://finance.yahoo.com/m/a9a992fd-d660-3267-b782-acd1954156f8/why-bank-of-america%E2%80%99s-safe.html?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T17:04:48+00:00",
+      "source": "Yahoo Finance",
+      "titre": "If Meta Sells New Shares, What Happens To Your Meta Stock?",
+      "lien": "https://www.trefis.com/stock/meta/articles/632501/if-meta-sells-new-shares-what-happens-to-your-meta-stock/2026-12-09?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-09T17:01:04+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Apple's iPhone $250M settlement claim deadline is coming up",
+      "lien": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/09/apple-iphone-siri-settlement-claim-deadline/93158946007/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T16:50:43+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Meta draws UK antitrust scrutiny after curbing rival AI tools on WhatsApp",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/meta-draws-uk-antitrust-scrutiny-165043002.html?.tsrc=rss",
+      "etiquettes": [
+        "justice"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "PG"
+      ],
+      "heure": "2026-12-09T16:26:58+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Tide, Huggies and Clorox Are in Your Laundry Room: $90,000 Across These 3 Household Brands Pays More Than $3,400 a Year",
+      "lien": "https://247wallst.com/investing/2026/12/09/tide-huggies-and-clorox-are-in-your-laundry-room-90000-across-these-3-household-brands-pays-more-than-3400-a-year/?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-09T16:17:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Bank of America flips on Roblox stock after GTA 6 test",
+      "lien": "https://www.thestreet.com/investing/stocks/bank-of-america-flips-on-roblox-stock-after-gta-6-test?.tsrc=rss",
+      "etiquettes": [
+        "analystes"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-09T16:10:32+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Apple (AAPL) Is Fast Tracking A HomeView Robot For 2027",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-fast-tracking-homeview-161032577.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "PEP"
+      ],
+      "heure": "2026-12-09T16:01:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Leading Belgian Non-Alcoholic Elixir Company Opius Announces $3.3 Million Equity Financing Round Led by Albert Baladi",
+      "lien": "https://finance.yahoo.com/small-business/articles/leading-belgian-non-alcoholic-elixir-160100699.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-09T15:51:55+00:00",
+      "source": "Yahoo Finance",
+      "titre": "4 “Sleep-Well-at-Night” Healthcare Dividend Stocks for Worry-Free Income",
+      "lien": "https://247wallst.com/investing/2026/12/09/4-sleep-well-at-night-healthcare-dividend-stocks-for-worry-free-income/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T15:51:46+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong?",
+      "lien": "https://www.tikr.com/blog/could-meta-actually-climb-16-or-is-stifel-totally-wrong-2?ref=yahoofinance&tlnk=yf-261209-m9cpp2v8&.tsrc=rss",
+      "etiquettes": [
+        "résultats",
+        "analystes"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL",
+        "NVDA"
+      ],
+      "heure": "2026-12-09T15:40:05+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+      "lien": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats",
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T15:21:09+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Some Banks Want Out of $18 Billion Oracle Data Center Loans. AMD Has a 50,000-GPU Problem",
+      "lien": "https://www.tikr.com/blog/some-banks-want-out-of-18-billion-oracle-data-center-loans-amd-has-a-50000-gpu-problem?ref=yahoofinance&tlnk=yf-261209-m8j68j4h&.tsrc=rss",
+      "etiquettes": [
+        "analystes"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-09T15:18:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "J&J Issues 2027 Outlook, Expects Drug Sales to Surpass $100B by 2032",
+      "lien": "https://finance.yahoo.com/healthcare/articles/j-j-issues-2027-outlook-151800681.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-09T15:15:35+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Apple Could Be Synopsys' Unnamed AI Customer, Says Citi: 'IP Issues Weighing On SNPS Are Behind Us'",
+      "lien": "https://stocktwits.com/news-articles/markets/equity/apple-could-be-synopsys-unnamed-ai-customer-says-citi-ip-issues-weighing-on-snps-are-behind-us/cN5jCreR9wF?.tsrc=rss",
+      "etiquettes": [
+        "analystes"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T15:15:06+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Meta and OpenAI Are Buying Their Way Into the Software Development Business. What Do They See Coming?",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/meta-openai-buying-way-software-151506507.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "PG"
+      ],
+      "heure": "2026-12-09T15:14:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "PG vs. CL: Which Consumer Staples Stock Has the Competitive Edge?",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/pg-vs-cl-consumer-staples-151400390.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP"
+      ],
+      "heure": "2026-12-09T15:05:12+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Stocks Perk Up, but the Real Tests Are Yet to Come",
+      "lien": "https://finance.yahoo.com/m/9ec34092-627b-36ff-a9ac-16351f402182/stocks-perk-up%2C-but-the-real.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "PG"
+      ],
+      "heure": "2026-12-09T15:03:15+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Clorox Is One of the Highest-Yielding Dividend Aristocrats: Here’s How Much $5,000 Has Grown in 10 Years",
+      "lien": "https://247wallst.com/investing/2026/12/09/clorox-is-one-of-the-highest-yielding-dividend-aristocrats-heres-how-much-5000-has-grown-in-10-years/?.tsrc=rss",
+      "etiquettes": [
+        "rachat/fusion",
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-09T15:00:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Supermetrics Connects with Google Cloud's Gemini agent",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/supermetrics-connects-google-clouds-gemini-150000990.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-09T14:59:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Cboe and Ondo Finance to Explore Expanding Global Access to Tokenized Stocks and ETFs",
+      "lien": "https://www.cryptoprowl.com/releases/cboe-and-ondo-finance-to-explore-expanding-global-access-to-tokenized-stocks-and-etfs-8301?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-09T14:49:57+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Apple pushes back against a massive $2 billion regulatory blow",
+      "lien": "https://finance.yahoo.com/technology/articles/apple-pushes-back-against-massive-144957149.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "PG"
+      ],
+      "heure": "2026-12-09T14:30:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "National Advertising Division Recommends Church & Dwight Discontinue “#1 Liquid Detergent Brand” Claims",
+      "lien": "https://finance.yahoo.com/media-advertising/articles/national-advertising-division-recommends-church-143000739.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-09T14:24:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "ABBV vs. JNJ: Which Drugmaker Has the Edge Heading Into 2027?",
+      "lien": "https://finance.yahoo.com/healthcare/articles/abbv-vs-jnj-drugmaker-edge-142400678.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "PEP"
+      ],
+      "heure": "2026-12-09T14:20:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Campbell’s Earnings Show Its Snack Problem Goes Beyond Falling Goldfish Sales",
+      "lien": "https://finance.yahoo.com/m/58f51e42-535d-34cf-9151-07fec5bc6dfe/campbell%E2%80%99s-earnings-show-its.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "PEP"
+      ],
+      "heure": "2026-12-09T14:05:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Is PepsiCo's Premium Snack Strategy Losing Its Growth Momentum?",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/pepsicos-premium-snack-strategy-losing-140500646.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP"
+      ],
+      "heure": "2026-12-09T14:00:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "American Express Introduces AI-Powered Experiences that Make Travel and Dining Discovery More Personal",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/american-express-introduces-ai-powered-140000815.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-09T14:00:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Femasys Appoints Karen Zaderej to Board of Directors",
+      "lien": "https://finance.yahoo.com/healthcare/articles/femasys-appoints-karen-zaderej-board-140000674.html?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "PG"
+      ],
+      "heure": "2026-12-09T14:00:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Downy and Meijer Commit Another $100,000 to Operation Warm, Powering More Winter Coat Donations in Grand Rapids and Cincinnati",
+      "lien": "https://finance.yahoo.com/small-business/articles/downy-meijer-commit-another-100-140000524.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-09T13:57:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "BAC vs. MS: Which Banking Giant Is the Smarter Pick for 2027?",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/bac-vs-ms-banking-giant-135700766.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO"
+      ],
+      "heure": "2026-12-09T13:55:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Fed to Deliver Final 2026 Interest Rate Decision at 2PM EST: NYSE Content Update",
+      "lien": "https://finance.yahoo.com/economy/policy/articles/fed-deliver-final-2026-interest-135500880.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO"
+      ],
+      "heure": "2026-12-09T13:48:30+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?",
+      "lien": "https://247wallst.com/investing/2026/12/09/coca-cola-has-quietly-outrun-ai-chip-stocks-buy-sell-or-hold-now/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ",
+        "KO",
+        "MCD",
+        "PEP",
+        "PG"
+      ],
+      "heure": "2026-12-09T13:42:41+00:00",
+      "source": "Yahoo Finance",
+      "titre": "The Dividend Payers That Kept Paying Through 2008 and 2020: What $500,000 in Them Pays a Month Today",
+      "lien": "https://247wallst.com/personal-finance/2026/12/09/the-dividend-payers-that-kept-paying-through-2008-and-2020-what-500000-in-them-pays-a-month-today/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP"
+      ],
+      "heure": "2026-12-09T13:28:12+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Trilogy Metals Reports Copper Equivalent Grades of Up to 8.17% at Alaska Arctic Project",
+      "lien": "https://investorshub.advfn.com/market-news/article/41536/trilogy-metals-reports-copper-equivalent-grades-of-up-to-8-17-at-alaska-arctic-project?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "PG"
+      ],
+      "heure": "2026-12-09T13:08:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Is Procter & Gamble’s 2026 Rally Built on Hype or Real Transformation?",
+      "lien": "https://247wallst.com/investing/2026/12/09/is-procter-gambles-2026-rally-built-on-hype-or-real-transformation/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO",
+        "PG"
+      ],
+      "heure": "2026-12-09T13:04:58+00:00",
+      "source": "Yahoo Finance",
+      "titre": "6 Dow Giants Quietly Turn October Breakouts Into Solid Gains",
+      "lien": "https://finance.yahoo.com/m/4723fe8f-96d7-35dd-8db1-a5be1d84b512/6-dow-giants-quietly-turn.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO"
+      ],
+      "heure": "2026-12-09T13:00:49+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Berkshire Hathaway Held These Consumer Dividend Stocks. Here’s What Each One Pays",
+      "lien": "https://247wallst.com/investing/2026/12/09/berkshire-hathaway-held-these-consumer-dividend-stocks-heres-what-each-one-pays/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-09T12:21:50+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Better Dividend Stock for Retirees: Bank of America vs. Atlantic Union Bankshares",
+      "lien": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-bank-of-america-vs-atlantic-union-bankshares?ref=yahoofinancedividend&tlnk=yf-261209-m8f2cv9h&.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "MCD"
+      ],
+      "heure": "2026-12-09T11:32:39+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Where Does Your Big Mac Money Go?",
+      "lien": "https://www.trefis.com/stock/mcd/articles/631688/where-does-your-big-mac-money-go/2026-12-09?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-09T11:17:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "BofA Says the Next Test for the AI Boom Is Whether Revenue Can Catch Up",
+      "lien": "https://www.ibtimes.com/bank-america-strategist-ai-spending-boom-risk-3810633?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-09T11:17:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "LLY vs. JNJ: Which Healthcare Giant is Worth Buying in 2027?",
+      "lien": "https://finance.yahoo.com/healthcare/articles/lly-vs-jnj-healthcare-giant-111700827.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP"
+      ],
+      "heure": "2026-12-09T09:12:18+00:00",
+      "source": "Yahoo Finance",
+      "titre": "American Express CEO Targets Mid-Teens EPS Growth in 2027 Despite Headwinds",
+      "lien": "https://www.marketbeat.com/instant-alerts/event-american-express-ceo-targets-mid-teens-eps-growth-in-2027-despite-headwinds-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "etiquettes": [
+        "résultats",
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO"
+      ],
+      "heure": "2026-12-09T07:25:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
+      "lien": "https://www.fool.com/investing/2026/12/09/greg-abel-is-holding-on-to-warren-buffett-s-coca-cola-stake-new-investors-should-be-patient/?.tsrc=rss",
+      "etiquettes": [
+        "rachat/fusion"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-09T07:11:22+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Texas Capital Bancshares And 2 More Undervalued Stocks To Watch",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/texas-capital-bancshares-2-more-071122292.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MCD"
+      ],
+      "heure": "2026-12-09T06:13:46+00:00",
+      "source": "Yahoo Finance",
+      "titre": "McDonald's (MCD) Tests Value Menus And Digital Push On An Overvalued Narrative",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-tests-value-menus-061346836.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MCD"
+      ],
+      "heure": "2026-12-09T05:59:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "The Zacks Analyst Blog Highlights Microsoft, McDonald's, Parker-Hannifin and Stratus",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-microsoft-055900959.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-09T03:17:05+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Is Freshworks (FRSH) Trading At A Discount As AI Hopes Build?",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/freshworks-frsh-trading-discount-ai-031705623.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP"
+      ],
+      "heure": "2026-12-09T02:13:50+00:00",
+      "source": "Yahoo Finance",
+      "titre": "American Express (AXP) Added Kathryn A Mikells To Its Board On December 2",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-added-kathryn-021350822.html?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO",
+        "MCD"
+      ],
+      "heure": "2026-12-09T00:53:04+00:00",
+      "source": "Yahoo Finance",
+      "titre": "‘My Ambition Is to Be Our Generation’s Berkshire Hathaway’: Chamath Palihapitiya’s 4 SPAC Companies Are Down as Much as 99% Since IPO",
+      "lien": "https://www.barchart.com/story/news/9197257/my-ambition-is-to-be-our-generations-berkshire-hathaway-chamath-palihapitiyas-4-spac-companies-are-down-as-much-as-99-since-ipo?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP",
+        "KO"
+      ],
+      "heure": "2026-12-09T00:41:49+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Warren Buffett Said Not Buying or Selling a Share of Coca-Cola or American Express Extended Berkshire’s ‘Rip Van Winkle Slumber.’ Those Two Stocks Now Pay Greg Abel’s Berkshire More Than $1.4 Billion a Year in Dividends",
+      "lien": "https://247wallst.com/investing/2026/12/08/warren-buffett-said-not-buying-or-selling-a-share-of-coca-cola-or-american-express-extended-berkshires-rip-van-winkle-slumber-those-two-stocks-now-pay-greg-abels-berkshire-more-than-1-4-bill/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-09T00:23:50+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Hedge Funds are Bullish on This Robotics and Automation Stock Heading into 2027",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/hedge-funds-bullish-robotics-automation-002350741.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "PEP"
+      ],
+      "heure": "2026-12-08T23:06:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Gold Gets a Second Look Amid Crypto Jitters",
+      "lien": "https://finance.yahoo.com/m/2204836e-7e4a-3ed8-a581-e0162eb9242e/gold-gets-a-second-look-amid.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-08T22:51:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Citi Is Still on the Hook for Sloppy Internal Controls After 6 Years",
+      "lien": "https://finance.yahoo.com/m/e303e85f-ccfd-3733-bca3-feb0e87c32a9/citi-is-still-on-the-hook-for.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-08T22:37:20+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Johnson & Johnson Just Promised Double-Digit Growth. Is the Dividend King a Buy?",
+      "lien": "https://www.fool.com/investing/2026/12/08/johnson-and-johnson-just-promised-double-digit-growth-is-the-dividend-king-a-buy/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-08T22:12:13+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Johnson & Johnson Targets $100 Billion in Drug Sales by 2032, Double-Digit Growth in 2029",
+      "lien": "https://www.marketbeat.com/instant-alerts/event-johnson-johnson-targets-100-billion-in-drug-sales-by-2032-double-digit-growth-in-2029-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ",
+        "KO"
+      ],
+      "heure": "2026-12-08T22:07:36+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Jim Cramer Says 17 Stocks Turned $1,000 Into $50 Million and the Winners Were Hiding in Plain Sight",
+      "lien": "https://247wallst.com/investing/2026/12/08/jim-cramer-says-17-stocks-turned-1000-into-50-million-and-the-winners-were-hiding-in-plain-sight/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-08T21:38:52+00:00",
+      "source": "SEC",
+      "titre": "Meta Platforms, Inc. filed a 8-K: director or officer change",
+      "lien": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948-index.htm",
+      "etiquettes": [],
+      "important": true
+    },
+    {
+      "actions": [
+        "KO",
+        "PEP"
+      ],
+      "heure": "2026-12-08T21:35:48+00:00",
+      "source": "Yahoo Finance",
+      "titre": "A $300,000 Portfolio in KeyCorp, PepsiCo and STAG Industrial Pays $12,806 a Year in Dividends. Here’s What Happens if One Cuts",
+      "lien": "https://www.tikr.com/blog/a-300000-portfolio-in-keycorp-pepsico-and-stag-industrial-pays-12847-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261208-5j46x3mg&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-08T21:30:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "SERA PROGNOSTICS ANNOUNCES APPOINTMENT OF SANJEEV NARULA TO ITS BOARD OF DIRECTORS",
+      "lien": "https://finance.yahoo.com/healthcare/articles/sera-prognostics-announces-appointment-sanjeev-213000522.html?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-08T21:27:13+00:00",
+      "source": "Yahoo Finance",
+      "titre": "He’ll Downsize at 67 and Walk Away With $350,000 From the House Sale. Here’s the Monthly Dividend Paycheck That Money Can Add",
+      "lien": "https://247wallst.com/personal-finance/2026/12/08/hell-downsize-at-67-and-walk-away-with-350000-from-the-house-sale-heres-the-monthly-dividend-paycheck-that-money-can-add/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-08T21:09:52+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Can Johnson & Johnson (JNJ) Keep Up With Its Cash Flow Story?",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-keep-cash-210952672.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-08T20:58:39+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Sector Update: Healthcare Stocks Lower Late Afternoon",
+      "lien": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-lower-afternoon-205839081.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP"
+      ],
+      "heure": "2026-12-08T20:39:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "American Express Calls Its Credit Quality \"Excellent.\" Its Stock Is Down 18% in 2026 Anyway.",
+      "lien": "https://www.fool.com/investing/2026/12/08/american-express-calls-its-credit-quality-excellent-its-stock-is-down-18-in-2026-anyway/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ",
+        "PG"
+      ],
+      "heure": "2026-12-08T20:37:59+00:00",
+      "source": "Yahoo Finance",
+      "titre": "3 Elite Dividend Stocks That Kept Paying You Through the Worst Market Crash in Decades",
+      "lien": "https://247wallst.com/investing/2026/12/08/3-elite-dividend-stocks-that-kept-paying-you-through-the-worst-market-crash-in-decades/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "MCD"
+      ],
+      "heure": "2026-12-08T20:24:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Top Analyst Reports for Microsoft, McDonald's & Parker-Hannifin",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-microsoft-mcdonalds-202400043.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ",
+        "KO",
+        "PG"
+      ],
+      "heure": "2026-12-08T20:11:36+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Monthly, Quarterly or Twice a Year: How to Line Up Dividend Payers So a $600,000 Portfolio Pays Something Every Month",
+      "lien": "https://247wallst.com/personal-finance/2026/12/08/monthly-quarterly-or-twice-a-year-how-to-line-up-dividend-payers-so-a-600000-portfolio-pays-something-every-month/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-08T19:30:07+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Why Some Investors Want Brian Moynihan Out as Bank of America Stock Lags Top Peers",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/why-investors-want-brian-moynihan-193007204.html?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO"
+      ],
+      "heure": "2026-12-08T19:13:49+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Coca Cola (KO) Stock Looks Fully Priced On Future Cash Flow",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-stock-looks-191349529.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    }
+  ],
+  "congres": [
+    {
+      "elu": "Hon. Steve Cohen",
+      "circonscription": "TN09",
+      "depot": "2026-12-08",
+      "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037975.pdf",
+      "lu": true,
+      "lignes": [
+        {
+          "date": "2026-11-25",
+          "action": null,
+          "actif": "US Treas Bills Int 0.000% Mat 2/25/2027 dtd 8/27/2026",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$250,001 - $500,000",
+          "delai": 13,
+          "retard": false,
+          "suivie": false
+        }
+      ]
+    },
+    {
+      "elu": "Hon. John J Mr McGuire III",
+      "circonscription": "VA05",
+      "depot": "2026-12-08",
+      "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+      "lu": true,
+      "lignes": [
+        {
+          "date": "2026-11-20",
+          "action": "AMZN",
+          "actif": "Amazon.com, Inc. - Common Stock",
+          "operation": "achat",
+          "titulaire": "conjoint",
+          "montant": "$1,001 - $15,000",
+          "delai": 18,
+          "retard": false,
+          "suivie": true
+        },
+        {
+          "date": "2026-11-12",
+          "action": "AVGO",
+          "actif": "Broadcom Inc. - Common Stock",
+          "operation": "achat",
+          "titulaire": "conjoint",
+          "montant": "$1,001 - $15,000",
+          "delai": 26,
+          "retard": false,
+          "suivie": false
+        },
+        {
+          "date": "2026-11-12",
+          "action": "MU",
+          "actif": "Micron Technology, Inc. - Common Stock",
+          "operation": "achat",
+          "titulaire": "conjoint",
+          "montant": "$1,001 - $15,000",
+          "delai": 26,
+          "retard": false,
+          "suivie": false
+        },
+        {
+          "date": "2026-11-20",
+          "action": "MSFT",
+          "actif": "Microsoft Corporation - Common Stock",
+          "operation": "achat",
+          "titulaire": "conjoint",
+          "montant": "$1,001 - $15,000",
+          "delai": 18,
+          "retard": false,
+          "suivie": true
+        },
+        {
+          "date": "2026-11-12",
+          "action": "NVDA",
+          "actif": "NVIDIA Corporation - Common Stock",
+          "operation": "vente partielle",
+          "titulaire": "conjoint",
+          "montant": "$1,001 - $15,000",
+          "delai": 26,
+          "retard": false,
+          "suivie": true
+        }
+      ]
+    },
+    {
+      "elu": "Hon. Maria Elvira Salazar",
+      "circonscription": "FL27",
+      "depot": "2026-12-08",
+      "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+      "lu": true,
+      "lignes": [
+        {
+          "date": "2026-11-05",
+          "action": "MMM",
+          "actif": "3M Company Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 33,
+          "retard": false,
+          "suivie": false
+        },
+        {
+          "date": "2026-11-05",
+          "action": "MMM",
+          "actif": "3M Company Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 33,
+          "retard": false,
+          "suivie": false
+        },
+        {
+          "date": "2026-11-05",
+          "action": "AMZN",
+          "actif": "Amazon.com, Inc. - Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 33,
+          "retard": false,
+          "suivie": true
+        },
+        {
+          "date": "2026-11-05",
+          "action": "AMZN",
+          "actif": "Amazon.com, Inc. - Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 33,
+          "retard": false,
+          "suivie": true
+        },
+        {
+          "date": "2026-11-05",
+          "action": "AAPL",
+          "actif": "Apple Inc. - Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 33,
+          "retard": false,
+          "suivie": true
+        },
+        {
+          "date": "2026-11-05",
+          "action": "AAPL",
+          "actif": "Apple Inc. - Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 33,
+          "retard": false,
+          "suivie": true
+        },
+        {
+          "date": "2026-11-30",
+          "action": "BEP",
+          "actif": "Brookfield Renewable Partners L.P. Limited Partnership Units",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 8,
+          "retard": false,
+          "suivie": false
+        },
+        {
+          "date": "2026-11-30",
+          "action": "GLW",
+          "actif": "Corning Incorporated Common Stock",
+          "operation": "vente partielle",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 8,
+          "retard": false,
+          "suivie": false
+        },
+        {
+          "date": "2026-11-05",
+          "action": "GEHC",
+          "actif": "GE HealthCare Technologies Inc. - Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 33,
+          "retard": false,
+          "suivie": false
+        },
+        {
+          "date": "2026-11-05",
+          "action": "GEHC",
+          "actif": "GE HealthCare Technologies Inc. - Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 33,
+          "retard": false,
+          "suivie": false
+        },
+        {
+          "date": "2026-11-11",
+          "action": "MRVL",
+          "actif": "Marvell Technology, Inc. - Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 27,
+          "retard": false,
+          "suivie": false
+        },
+        {
+          "date": "2026-11-05",
+          "action": "META",
+          "actif": "Meta Platforms, Inc. - Class A Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 33,
+          "retard": false,
+          "suivie": true
+        },
+        {
+          "date": "2026-11-30",
+          "action": "META",
+          "actif": "Meta Platforms, Inc. - Class A Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 8,
+          "retard": false,
+          "suivie": true
+        },
+        {
+          "date": "2026-11-05",
+          "action": "MSFT",
+          "actif": "Microsoft Corporation - Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 33,
+          "retard": false,
+          "suivie": true
+        },
+        {
+          "date": "2026-11-10",
+          "action": "NVDA",
+          "actif": "NVIDIA Corporation - Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 28,
+          "retard": false,
+          "suivie": true
+        },
+        {
+          "date": "2026-11-10",
+          "action": "NVDA",
+          "actif": "NVIDIA Corporation - Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 28,
+          "retard": false,
+          "suivie": true
+        },
+        {
+          "date": "2026-11-30",
+          "action": "NVDA",
+          "actif": "NVIDIA Corporation - Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 8,
+          "retard": false,
+          "suivie": true
+        },
+        {
+          "date": "2026-11-05",
+          "action": "PFE",
+          "actif": "Pfizer, Inc. Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 33,
+          "retard": false,
+          "suivie": false
+        },
+        {
+          "date": "2026-11-05",
+          "action": "PFE",
+          "actif": "Pfizer, Inc. Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 33,
+          "retard": false,
+          "suivie": false
+        },
+        {
+          "date": "2026-11-05",
+          "action": "GWW",
+          "actif": "W.W. Grainger, Inc. Common Stock",
+          "operation": "achat",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 33,
+          "retard": false,
+          "suivie": false
+        }
+      ]
+    },
+    {
+      "elu": "Hon. Carol Devine Miller",
+      "circonscription": "WV01",
+      "depot": "2026-12-07",
+      "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+      "lu": true,
+      "lignes": [
+        {
+          "date": "2026-11-02",
+          "action": "CVX",
+          "actif": "Chevron Corporation Common Stock",
+          "operation": "vente partielle",
+          "titulaire": "conjoint",
+          "montant": "$15,001 - $50,000",
+          "delai": 35,
+          "retard": false,
+          "suivie": false
+        },
+        {
+          "date": "2026-11-02",
+          "action": "EOG",
+          "actif": "EOG Resources, Inc. Common Stock",
+          "operation": "vente partielle",
+          "titulaire": "conjoint",
+          "montant": "$1,001 - $15,000",
+          "delai": 35,
+          "retard": false,
+          "suivie": false
+        },
+        {
+          "date": "2026-11-02",
+          "action": "SPGI",
+          "actif": "S&P Global Inc. Common Stock",
+          "operation": "achat",
+          "titulaire": "conjoint",
+          "montant": "$15,001 - $50,000",
+          "delai": 35,
+          "retard": false,
+          "suivie": false
+        }
+      ]
+    },
+    {
+      "elu": "Hon. Daniel Goldman",
+      "circonscription": "NY10",
+      "depot": "2026-12-07",
+      "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
+      "lu": true,
+      "lignes": [
+        {
+          "date": "2026-11-16",
+          "action": "TBLA",
+          "actif": "Taboola.com Ltd. - Ordinary Shares",
+          "operation": "vente",
+          "titulaire": "l'élu(e)",
+          "montant": "$1,001 - $15,000",
+          "delai": 21,
+          "retard": false,
+          "suivie": false
+        }
+      ]
+    }
+  ],
+  "titre": "Point du matin — 09/12/2026",
+  "date": "2026-12-09",
+  "genere": "2026-12-09T21:46:52+00:00",
+  "notes": []
+}
