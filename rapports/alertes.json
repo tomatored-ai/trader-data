@@ -1,6 +1,20 @@
 [
   {
     "action": "NVDA",
+    "texte": "NVDA a bougé de 5 % ou plus depuis la clôture d'hier — cours 125.57 $",
+    "cours": 125.57,
+    "bourse_ouverte": false,
+    "heure": "2026-12-11T06:39:02+00:00"
+  },
+  {
+    "action": "JNJ",
+    "texte": "JNJ a bougé de 3 % ou plus depuis la clôture d'hier — cours 257.19 $",
+    "cours": 257.19,
+    "bourse_ouverte": false,
+    "heure": "2026-12-11T06:39:02+00:00"
+  },
+  {
+    "action": "NVDA",
     "texte": "NVDA a bougé de 5 % ou plus depuis la clôture d'hier — cours 130.87 $",
     "cours": 130.87,
     "bourse_ouverte": false,
