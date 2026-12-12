@@ -1,5 +1,12 @@
 [
   {
+    "action": "META",
+    "texte": "META a bougé de 5 % ou plus depuis la clôture d'hier — cours 687.34 $",
+    "cours": 687.34,
+    "bourse_ouverte": false,
+    "heure": "2026-12-12T06:35:55+00:00"
+  },
+  {
     "action": "NVDA",
     "texte": "NVDA a bougé de 5 % ou plus depuis la clôture d'hier — cours 125.57 $",
     "cours": 125.57,
