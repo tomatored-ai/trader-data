@@ -1,5 +1,12 @@
 [
   {
+    "action": "NVDA",
+    "texte": "NVDA a bougé de 5 % ou plus depuis la clôture d'hier — cours 138.19 $",
+    "cours": 138.19,
+    "bourse_ouverte": true,
+    "heure": "2026-12-17T18:29:07+00:00"
+  },
+  {
     "action": "PEP",
     "texte": "PEP a bougé de 3 % ou plus depuis la clôture d'hier — cours 138.81 $",
     "cours": 138.81,

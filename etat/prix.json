@@ -1,86 +1,86 @@
 {
-  "as_of": "2026-12-16T21:48:27Z",
+  "as_of": "2026-12-17T18:28:59Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills.",
   "prices": {
-    "AAPL": 326.57,
-    "MSFT": 422.29,
-    "NVDA": 123.28,
-    "AMZN": 250.29,
-    "GOOGL": 266.0,
-    "META": 677.91,
-    "AXP": 289.07,
-    "BAC": 44.78,
-    "KO": 93.14,
-    "PEP": 136.1,
-    "JNJ": 253.5,
-    "PG": 172.78,
-    "MCD": 279.0
+    "AAPL": 329.46,
+    "MSFT": 440.905,
+    "NVDA": 138.19,
+    "AMZN": 258.97,
+    "GOOGL": 278.69,
+    "META": 708.53,
+    "AXP": 299.044,
+    "BAC": 46.085,
+    "KO": 92.75,
+    "PEP": 136.579,
+    "JNJ": 252.33,
+    "PG": 171.82,
+    "MCD": 279.17
   },
   "detail": {
     "AAPL": {
-      "prev_close": 327.68,
-      "time": "2026-12-16T21:00:01Z",
+      "prev_close": 326.57,
+      "time": "2026-12-17T18:28:56Z",
       "source": "yahoo"
     },
     "MSFT": {
-      "prev_close": 422.28,
-      "time": "2026-12-16T21:00:00Z",
+      "prev_close": 422.29,
+      "time": "2026-12-17T18:29:00Z",
       "source": "yahoo"
     },
     "NVDA": {
-      "prev_close": 119.22,
-      "time": "2026-12-16T21:00:00Z",
+      "prev_close": 123.28,
+      "time": "2026-12-17T18:29:00Z",
       "source": "yahoo"
     },
     "AMZN": {
-      "prev_close": 250.87,
-      "time": "2026-12-16T21:00:00Z",
+      "prev_close": 250.29,
+      "time": "2026-12-17T18:29:00Z",
       "source": "yahoo"
     },
     "GOOGL": {
-      "prev_close": 262.57,
-      "time": "2026-12-16T21:00:01Z",
+      "prev_close": 266.0,
+      "time": "2026-12-17T18:29:01Z",
       "source": "yahoo"
     },
     "META": {
-      "prev_close": 657.72,
-      "time": "2026-12-16T21:00:01Z",
+      "prev_close": 677.91,
+      "time": "2026-12-17T18:29:01Z",
       "source": "yahoo"
     },
     "AXP": {
-      "prev_close": 289.59,
-      "time": "2026-12-16T21:01:52Z",
+      "prev_close": 289.07,
+      "time": "2026-12-17T18:28:37Z",
       "source": "yahoo"
     },
     "BAC": {
-      "prev_close": 44.21,
-      "time": "2026-12-16T21:00:02Z",
+      "prev_close": 44.78,
+      "time": "2026-12-17T18:29:00Z",
       "source": "yahoo"
     },
     "KO": {
-      "prev_close": 93.33,
-      "time": "2026-12-16T21:00:02Z",
+      "prev_close": 93.14,
+      "time": "2026-12-17T18:29:00Z",
       "source": "yahoo"
     },
     "PEP": {
-      "prev_close": 137.36,
-      "time": "2026-12-16T21:00:00Z",
+      "prev_close": 136.1,
+      "time": "2026-12-17T18:29:03Z",
       "source": "yahoo"
     },
     "JNJ": {
-      "prev_close": 255.67,
-      "time": "2026-12-16T21:00:02Z",
+      "prev_close": 253.5,
+      "time": "2026-12-17T18:29:04Z",
       "source": "yahoo"
     },
     "PG": {
-      "prev_close": 171.84,
-      "time": "2026-12-16T21:02:32Z",
+      "prev_close": 172.78,
+      "time": "2026-12-17T18:28:57Z",
       "source": "yahoo"
     },
     "MCD": {
-      "prev_close": 282.71,
-      "time": "2026-12-16T21:00:02Z",
+      "prev_close": 279.0,
+      "time": "2026-12-17T18:29:03Z",
       "source": "yahoo"
     }
   }
