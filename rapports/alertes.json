@@ -1,5 +1,12 @@
 [
   {
+    "action": "GOOGL",
+    "texte": "GOOGL a bougé de 5 % ou plus depuis la clôture d'hier — cours 279.92 $",
+    "cours": 279.92,
+    "bourse_ouverte": false,
+    "heure": "2026-12-17T22:51:41+00:00"
+  },
+  {
     "action": "NVDA",
     "texte": "NVDA a bougé de 5 % ou plus depuis la clôture d'hier — cours 138.19 $",
     "cours": 138.19,
