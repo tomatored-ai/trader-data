@@ -1,0 +1,1556 @@
+{
+  "actualites": [
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-31T14:33:52+00:00",
+      "source": "Yahoo Finance",
+      "titre": "FTSE 100 beats Wall Street as Nvidia scandal roils tech sector",
+      "lien": "https://uk.finance.yahoo.com/news/ftse-100-beats-wall-street-143352592.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-31T14:30:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Bank of America sees $1.6 trillion in S&P 500 passive fund outflows by 2030 — and names sectors to buy instead",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sees-1-6-143000155.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL",
+        "MSFT"
+      ],
+      "heure": "2026-12-31T14:25:04+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Retiring From Microsoft? Don't Roll Your Shares Over Yet",
+      "lien": "https://www.trefis.com/stock/msft/articles/640543/retiring-from-microsoft-don-t-roll-your-shares-over-yet/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-31T14:24:28+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Why the NSA's public warning on encryption is so out of the ordinary",
+      "lien": "https://finance.yahoo.com/video/why-the-nsas-public-warning-on-encryption-is-so-out-of-the-ordinary-142428515.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-31T14:22:31+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Google Can Soon Walk Away From Its $920 Million-a-Month SpaceX Deal on 90 Days’ Notice",
+      "lien": "https://247wallst.com/investing/2026/12/31/google-can-soon-walk-away-from-its-920-million-a-month-spacex-deal-on-90-days-notice/?.tsrc=rss",
+      "etiquettes": [
+        "rachat/fusion"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-31T14:20:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
+      "lien": "https://www.fool.com/investing/2026/12/31/wall-street-thinks-nvidia-will-hit-usd233-in-2027-i-think-it-will-go-far-higher/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-31T14:11:46+00:00",
+      "source": "Yahoo Finance",
+      "titre": "‘I Cut Them Off,’ Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here’s What It Means for a 62-Year-Old With $150,000 in Anthropic",
+      "lien": "https://247wallst.com/investing/2026/12/31/i-cut-them-off-says-elon-musk-anthropic-stock-is-up-43-in-a-month-heres-what-it-means-for-a-62-year-old-with-150000-in-anthropic/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-31T14:10:20+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Alphabet (GOOGL) Stock May Be 43% Undervalued After Gemini Cyberattack",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-stock-may-43-141020272.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-31T14:09:41+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Dell Is Down 40% From Its September High. What Will It Take to Get Back to $590?",
+      "lien": "https://www.tikr.com/blog/dell-is-down-40-from-its-september-high-what-will-it-take-to-get-back-to-590?ref=yahoofinance&tlnk=yf-261231-qx3mjmqw&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-31T14:07:26+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Amazon Is Sitting on a $297 Billion Anthropic Jackpot",
+      "lien": "https://247wallst.com/investing/2026/12/31/amazon-is-sitting-on-a-297-billion-anthropic-jackpot/?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "MSFT",
+        "NVDA"
+      ],
+      "heure": "2026-12-31T14:05:46+00:00",
+      "source": "Yahoo Finance",
+      "titre": "‘AMD Venice Will Blow the Rest of the Market Out of the Water,’ Says SemiAnalysis’ Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand",
+      "lien": "https://247wallst.com/investing/2026/12/31/amd-venice-will-blow-the-rest-of-the-market-out-of-the-water-says-semianalysis-sagar-kumathe-amd-is-up-118-this-year-as-ai-agents-lift-cpu-demand/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-31T14:04:09+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Sector Update: Tech Stocks Mixed Pre-Bell Thursday",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-mixed-pre-140409598.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-31T14:03:49+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Citi Cut Its Bank of America Target to $57. It Still Sees 22% Upside",
+      "lien": "https://www.tikr.com/blog/citi-cut-its-bank-of-america-target-to-57-it-still-sees-22-upside?ref=yahoofinance&tlnk=yf-261231-9fj392hp&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-31T14:03:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "ServiceNow Could Be Sitting on a Massive Opportunity as AI Moves Into Enterprise Workflows",
+      "lien": "https://247wallst.com/investing/2026/12/31/servicenow-could-be-sitting-on-a-massive-opportunity-as-ai-moves-into-enterprise-workflows/?.tsrc=rss",
+      "etiquettes": [
+        "justice"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "GOOGL",
+        "META"
+      ],
+      "heure": "2026-12-31T14:00:31+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Why Should Amazon Stock Holders Watch This Number?",
+      "lien": "https://www.trefis.com/stock/amzn/articles/640758/why-should-amazon-stock-holders-watch-this-number/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP"
+      ],
+      "heure": "2026-12-31T14:00:30+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Visa Or JPMorgan Stock: Which Should You Buy?",
+      "lien": "https://www.trefis.com/stock/v/articles/631684/visa-or-jpmorgan-stock-visa-turns-51-cents-of-each-1-in-sales-into-profit-jpmorgan-31/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL",
+        "GOOGL",
+        "META"
+      ],
+      "heure": "2026-12-31T14:00:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "What Apple needs to do — and not just say — about AI in 2027",
+      "lien": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-31T13:53:22+00:00",
+      "source": "Yahoo Finance",
+      "titre": "These 2 ETFs Offer Very Different Ways to Play Apple in 2027",
+      "lien": "https://247wallst.com/investing/etf/2026/12/31/these-2-etfs-offer-very-different-ways-to-play-apple-in-2027/?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL",
+        "AMZN",
+        "MSFT"
+      ],
+      "heure": "2026-12-31T13:52:27+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Dan Ives Sees Up to 51% Upside in Microsoft From Here",
+      "lien": "https://247wallst.com/investing/2026/12/31/dan-ives-sees-up-to-51-upside-in-microsoft-from-here/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL",
+        "META"
+      ],
+      "heure": "2026-12-31T13:45:44+00:00",
+      "source": "Yahoo Finance",
+      "titre": "28 Funds Dumped Alphabet While 14 Piled Into Meta—Quit Buying the Loser’s Dip",
+      "lien": "https://247wallst.com/investing/2026/12/31/28-funds-dumped-alphabet-while-14-piled-into-meta-quit-buying-the-losers-dip/?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL",
+        "MSFT"
+      ],
+      "heure": "2026-12-31T13:44:09+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Before 2027 Begins: This Year's Unpredictable Moments",
+      "lien": "https://www.mediapost.com/publications/article/420416/before-2027-begins-this-years-unpredictable-mome.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "META"
+      ],
+      "heure": "2026-12-31T13:43:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "NIL Club Brought Subway, Meta and Amazon to College Athletes in 2026 and Added New Ways to Earn",
+      "lien": "https://finance.yahoo.com/small-business/articles/nil-club-brought-subway-meta-134300711.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-31T13:38:54+00:00",
+      "source": "Yahoo Finance",
+      "titre": "JEPI Paid About $162,700 on $500,000 Over Four Years. SPYI Paid About $264,100, and Its Shares Grew More Too",
+      "lien": "https://247wallst.com/personal-finance/2026/12/31/jepi-paid-about-162700-on-500000-over-four-years-spyi-paid-about-264100-and-its-shares-grew-more-too/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "NVDA"
+      ],
+      "heure": "2026-12-31T13:38:17+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Amazon Is Raising the Rent on Nvidia’s B200 Again. The GPU Glut Isn’t Here Yet",
+      "lien": "https://www.tikr.com/blog/amazon-is-raising-the-rent-on-nvidias-b200-again-the-gpu-glut-isnt-here-yet?ref=yahoofinance&tlnk=yf-261231-754g2p37&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-31T13:38:16+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Amazon Deprecates Ad-Pacing Metrics, Says Data Unreliable",
+      "lien": "https://www.mediapost.com/publications/article/420427/amazon-removes-some-ad-pacing-metrics-says-data-i.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "GOOGL",
+        "META"
+      ],
+      "heure": "2026-12-31T13:37:49+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Claude “Feels Pretty Clunky” Next to Meta’s Muse, per SaaStr’s Jason Lemkin. That’s Great News for Meta",
+      "lien": "https://www.tikr.com/blog/claude-feels-pretty-clunky-next-to-metas-muse-per-saastrs-jason-lemkin-thats-great-news-for-meta?ref=yahoofinance&tlnk=yf-261231-v24g4vrq&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA"
+      ],
+      "heure": "2026-12-31T13:37:26+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+      "lien": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "MSFT"
+      ],
+      "heure": "2026-12-31T13:31:54+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Oracle Stock Owners Face A $43 Billion Yearly Gap",
+      "lien": "https://www.trefis.com/stock/orcl/articles/640695/oracle-stock-owners-face-a-43-billion-yearly-gap/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-31T13:30:45+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Apple Reportedly Agrees to Pay Samsung 30% More for Memory Chips",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/apple-reportedly-agrees-pay-samsung-133045886.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-31T13:29:56+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Anthropic CEO Calls for Stronger AI Security After Cyberattacks",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-calls-stronger-ai-132956504.html?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-31T13:26:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Anthropic CEO Delivers Stark AI Warning as Hack Threat Reaches 3 Firms",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-delivers-stark-ai-132601336.html?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants",
+        "risque"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "PEP"
+      ],
+      "heure": "2026-12-31T13:24:21+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Dividend safety check: PEP, KMB, and WEC for a 2027 income portfolio",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/dividend-safety-check-pep-kmb-132421650.html?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-31T13:22:21+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers",
+      "lien": "https://247wallst.com/investing/2026/12/31/super-micro-lawsuit-claims-an-nvidia-inspector-was-paid-off-to-pass-data-centers/?.tsrc=rss",
+      "etiquettes": [
+        "justice"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-31T13:20:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Prediction: This Is What a $5,000 Investment in Nvidia Right Now Could Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario",
+      "lien": "https://www.fool.com/investing/2026/12/31/prediction-this-is-what-a-usd5-000-investment-in-nvidia-right-now-could-be-worth-by-the-end-of-2027-in-a-best-case-and-worst-case-scenario/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-31T13:19:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+      "lien": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MSFT"
+      ],
+      "heure": "2026-12-31T13:15:20+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Why Rates Are The Wrong Guide To Microsoft Stock",
+      "lien": "https://www.trefis.com/stock/msft/articles/640754/why-rates-are-the-wrong-guide-to-microsoft-stock/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-31T13:12:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "2 Stocks That Are Better Buys Than Nvidia Right Now",
+      "lien": "https://www.fool.com/investing/2026/12/31/2-stocks-that-are-better-buys-than-nvidia-right-now/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-31T13:08:40+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Missed Fortinet (FTNT)'s 176% Run? Here Is What Holders Saw",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/missed-fortinet-ftnt-176-run-130840205.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL",
+        "NVDA"
+      ],
+      "heure": "2026-12-31T13:05:15+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Why Google Slips Your Question Into AI Mode",
+      "lien": "https://www.trefis.com/stock/googl/articles/632000/5-cents-a-search-why-google-slips-your-question-into-ai-mode/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-31T13:03:52+00:00",
+      "source": "Yahoo Finance",
+      "titre": "What Would $10,000 in Verizon Communications Look Like After Reinvesting Every Dividend for 15 Years?",
+      "lien": "https://247wallst.com/investing/2026/12/31/what-would-10000-in-verizon-communications-look-like-after-reinvesting-every-dividend-for-15-years/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-31T13:00:31+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Options Price A $10,000 Marvell Stake To Swing Thousands",
+      "lien": "https://www.trefis.com/stock/mrvl/articles/640723/options-price-a-10-000-marvell-stake-to-swing-thousands/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "PG"
+      ],
+      "heure": "2026-12-31T12:55:20+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Chevron's Inflation Edge Is Smaller Than It Looks",
+      "lien": "https://www.trefis.com/stock/cvx/articles/640703/chevron-s-inflation-edge-is-smaller-than-it-looks/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "GOOGL",
+        "MSFT",
+        "NVDA"
+      ],
+      "heure": "2026-12-31T12:52:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Oracle Ramps Up Data Center Expansion: Is More Revenue Growth Ahead?",
+      "lien": "https://finance.yahoo.com/technology/articles/oracle-ramps-data-center-expansion-125200394.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-31T12:51:55+00:00",
+      "source": "Yahoo Finance",
+      "titre": "A $9.3 Billion Fund Has 16% of Its Stock Portfolio in Alphabet. The Stock Has Fallen 18% Since Sept. 30",
+      "lien": "https://www.tikr.com/blog/a-9-3-billion-fund-has-16-of-its-stock-portfolio-in-alphabet-the-stock-has-fallen-16-since-sept-30?ref=yahoofinance&tlnk=yf-261231-hmxc49cc&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-31T12:48:22+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Fortinet Stock Hits a One-Year High With Billings Growing Faster Than Sales",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/fortinet-stock-hits-one-high-124822238.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-31T12:47:53+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Nvidia Stock at $400 or $150? Here’s the Bull and Bear Case",
+      "lien": "https://247wallst.com/investing/2026/12/31/nvidia-stock-at-400-or-150-heres-the-bull-and-bear-case/?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-31T12:47:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "JPM vs. BAC: Which Banking Giant is Likely to Outperform in 2027?",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/jpm-vs-bac-banking-giant-124700139.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats",
+        "analystes"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-31T12:45:31+00:00",
+      "source": "Yahoo Finance",
+      "titre": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says",
+      "lien": "https://www.benzinga.com/markets/prediction-markets/26/12/64525572/kalshi-nvidia-gpu-hedging-gambling?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL",
+        "AMZN",
+        "GOOGL",
+        "MSFT",
+        "NVDA"
+      ],
+      "heure": "2026-12-31T12:45:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Amazon, Alphabet, or Microsoft: Which Is the Best Pick for 2027?",
+      "lien": "https://www.fool.com/investing/2026/12/31/amazon-alphabet-or-microsoft-which-is-the-best-pick-for-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "NVDA"
+      ],
+      "heure": "2026-12-31T12:42:40+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Opinion: AI Faces “a Very Rough Start to the New Year,” per Dan Niles. Nvidia Holders Shouldn’t Rush to Buy",
+      "lien": "https://www.tikr.com/blog/opinion-ai-faces-a-very-rough-start-to-the-new-year-per-dan-niles-nvidia-holders-shouldnt-rush-to-buy?ref=yahoofinance&tlnk=yf-261231-6f9rw9v6&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL"
+      ],
+      "heure": "2026-12-31T12:39:42+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After.",
+      "lien": "https://247wallst.com/investing/2026/12/31/google-ai-breach-echoes-solarwinds-heres-what-cybersecurity-stocks-did-in-the-year-after/?.tsrc=rss",
+      "etiquettes": [
+        "risque"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-31T12:37:27+00:00",
+      "source": "Yahoo Finance",
+      "titre": "This Week In E-Commerce - Alibaba Faces Legal Challenges Amid Alleged Business Ties",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/week-e-commerce-alibaba-faces-123727066.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MSFT"
+      ],
+      "heure": "2026-12-31T12:34:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027?",
+      "lien": "https://www.fool.com/coverage/better-buy/2026/12/31/advanced-micro-devices-vs-taiwan-semiconductor-manufacturing-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-31T12:30:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Purpose Investments Inc. Announces 2026 Final Annual Capital Gain and Income Distributions for Purpose Mutual Fund Trusts",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/purpose-investments-inc-announces-2026-123000991.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-31T12:27:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Here’s How Much Amazon’s Anthropic Stake Is Worth Now",
+      "lien": "https://www.fool.com/investing/2026/12/31/here-s-how-much-amazon-s-anthropic-stake-is-worth-now/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO"
+      ],
+      "heure": "2026-12-31T12:27:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Prices Are Pinching Shoppers. Here Are 3 Consumer Staples Stocks to Buy for 2027.",
+      "lien": "https://www.fool.com/investing/2026/12/31/prices-are-pinching-shoppers-3-consumer-staples-stocks-to-buy-for-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "PG"
+      ],
+      "heure": "2026-12-31T12:24:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Can Kimberly-Clark Sustain Its Operating Margin Momentum in 2027?",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/kimberly-clark-sustain-operating-margin-122400420.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-31T12:20:22+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Why Has Target Stock Gone Up So Much?",
+      "lien": "https://www.trefis.com/stock/tgt/articles/640670/why-has-target-stock-gone-up-so-much/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-31T12:15:26+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Is AMD Worth 12 Times Hewlett Packard Enterprise?",
+      "lien": "https://www.trefis.com/stock/amd/articles/637725/is-amd-worth-12-times-hewlett-packard-enterprise/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL",
+        "META",
+        "NVDA"
+      ],
+      "heure": "2026-12-31T12:10:47+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Which Magnificent Seven Stock Should You Own In 2027?",
+      "lien": "https://www.trefis.com/stock/nvda/articles/638633/which-magnificent-seven-stock-should-you-own-in-2027/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-31T12:10:46+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Retiring Before Medicare? One Extra Dollar Can Cost $25,000",
+      "lien": "https://www.trefis.com/stock/voo/articles/640552/retiring-before-medicare-one-extra-dollar-can-cost-25-000/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-31T12:10:19+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Amazon (AMZN) Stock Could Trade At A Discount To Cash Flow",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-stock-could-trade-121019619.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN",
+        "NVDA"
+      ],
+      "heure": "2026-12-31T12:07:44+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
+      "lien": "https://247wallst.com/investing/2026/12/31/qualcomm-fell-13-in-3-months-two-wall-street-analysts-expect-roughly-80-gains-from-here/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-31T12:06:52+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Warning for Micron: Apple’s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead",
+      "lien": "https://www.tikr.com/blog/warning-for-micron-apples-inventory-just-hit-a-record-14-5-billion-memory-buyers-may-have-bought-ahead?ref=yahoofinance&tlnk=yf-261231-rfpxq6mc&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AMZN"
+      ],
+      "heure": "2026-12-31T12:06:48+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Forget SpaceX: Amazon Could Win the Compute Anthropic Planned to Spend $3 Billion a Month On",
+      "lien": "https://www.tikr.com/blog/forget-spacex-amazon-could-win-the-compute-anthropic-planned-to-spend-3-billion-a-month-on?ref=yahoofinance&tlnk=yf-261231-5h5g53pr&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-31T12:00:15+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Should You Buy Qualcomm Stock For Its Cash Yield?",
+      "lien": "https://www.trefis.com/stock/qcom/articles/640647/should-you-buy-qualcomm-stock-for-its-cash-yield/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-31T11:55:16+00:00",
+      "source": "Yahoo Finance",
+      "titre": "You Didn't Miss Clear Signs Before AppLovin's Run",
+      "lien": "https://www.trefis.com/stock/app/articles/640622/you-didn-t-miss-clear-signs-before-applovin-s-run/2026-12-31?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "MSFT"
+      ],
+      "heure": "2026-12-31T11:50:27+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Netskope's Run Rewarded Patience More Than Foresight",
+      "lien": "https://www.trefis.com/stock/ntsk/articles/640620/netskope-s-run-rewarded-patience-more-than-foresight/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MSFT"
+      ],
+      "heure": "2026-12-31T11:47:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "3 AI Stocks to Watch for Balance Sheet Strength After the 2026 Selloff",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/3-ai-stocks-watch-balance-114700825.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-31T11:40:14+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Google Stock At $282: What If Search Keeps Slowing?",
+      "lien": "https://www.trefis.com/stock/googl/articles/640359/google-stock-at-286-what-if-search-keeps-slowing/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-31T11:35:28+00:00",
+      "source": "Yahoo Finance",
+      "titre": "How Much Could Baby-Formula Lawsuits Cost Abbott?",
+      "lien": "https://www.trefis.com/stock/abt/articles/640329/how-much-could-baby-formula-lawsuits-cost-abbott/2026-12-31?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL",
+        "MSFT"
+      ],
+      "heure": "2026-12-31T11:30:42+00:00",
+      "source": "Yahoo Finance",
+      "titre": "At 57 With $800,000 In An Old 401(k)? Leave $150,000 There Before Moving The Rest To VOO",
+      "lien": "https://www.trefis.com/stock/voo/articles/640040/at-57-with-800-000-in-an-old-401-k-leave-150-000-there-before-moving-the-rest-to-voo/2026-12-30?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO"
+      ],
+      "heure": "2026-12-31T11:22:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Could Generate Over 10 Years",
+      "lien": "https://www.fool.com/investing/2026/12/31/if-you-invest-200-per-month-in-coca-cola-heres-the-dividend-income-it-could-generate-over-10-years/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "PG"
+      ],
+      "heure": "2026-12-31T11:12:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Constellation Brands Q3 Earnings Preview: Beer Growth & Costs in Focus",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/constellation-brands-q3-earnings-preview-111200335.html?.tsrc=rss",
+      "etiquettes": [
+        "résultats"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "META",
+        "MSFT"
+      ],
+      "heure": "2026-12-31T11:11:59+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Big Tech’s Capex Consensus Climbed $800 Billion This Year to “About $1.9 Trillion,” per Goldman. So Who Collects the Most?",
+      "lien": "https://www.tikr.com/blog/big-tech-capex-nvidia-biggest-winner?ref=yahoofinance&tlnk=yf-261231-p2mxg7jh&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-31T11:04:18+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Google, Meta and TikTok Lose Major Legal Fight in California",
+      "lien": "https://finance.yahoo.com/media-advertising/articles/google-meta-tiktok-lose-major-110418841.html?.tsrc=rss",
+      "etiquettes": [
+        "justice"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "MCD"
+      ],
+      "heure": "2026-12-31T11:00:20+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Starbucks Owners Need Time: $100,000 Once Fell To $18,000",
+      "lien": "https://www.trefis.com/stock/sbux/articles/640408/starbucks-owners-need-time-100-000-once-fell-to-18-000/2026-12-30?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL",
+        "META"
+      ],
+      "heure": "2026-12-31T11:00:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
+      "lien": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL",
+        "MSFT"
+      ],
+      "heure": "2026-12-31T11:00:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+      "lien": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-31T11:00:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "The AI boom brought billions in investment. Tech layoffs still surged in 2026",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/ai-boom-brought-billions-investment-110000451.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "PG"
+      ],
+      "heure": "2026-12-31T11:00:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "The cost-of-living problem retail can solve: Fmr Walmart Intl CEO",
+      "lien": "https://finance.yahoo.com/video/cost-living-problem-retail-solve-110000848.html?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO",
+        "PEP"
+      ],
+      "heure": "2026-12-31T09:50:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Here's How Many Shares of PepsiCo You'd Need for $10,000 in Yearly Dividends",
+      "lien": "https://www.fool.com/investing/2026/12/31/heres-how-many-shares-of-pepsico-youd-need-for-10000-in-yearly-dividends/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO"
+      ],
+      "heure": "2026-12-31T09:26:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "What Is One of the Best Dividend Stocks to Buy With $5,000 Right Now?",
+      "lien": "https://www.fool.com/investing/2026/12/31/what-is-one-of-the-best-dividend-stocks-to-buy-with-5000-right-now/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-31T09:17:36+00:00",
+      "source": "Yahoo Finance",
+      "titre": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
+      "lien": "https://stocktwits.com/news-articles/markets/equity/new-chip-curbs-and-gemini-ai-hack-keep-tech-investors-on-alert-as-2026-closes/cN3bRhLRaXv?.tsrc=rss",
+      "etiquettes": [
+        "risque"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "META",
+        "MSFT"
+      ],
+      "heure": "2026-12-31T08:23:14+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Wall Street Is “Forecasting a 70% Rise” in Hyperscaler Spending for 2027. Microsoft and Meta Holders Foot the Bill",
+      "lien": "https://www.tikr.com/blog/wall-street-is-forecasting-a-70-rise-in-hyperscaler-spending-for-2027-microsoft-and-meta-holders-foot-the-bill?ref=yahoofinance&tlnk=yf-261231-7c69wvhc&.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "PEP"
+      ],
+      "heure": "2026-12-31T08:02:08+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades",
+      "lien": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-back-spcx-shop-and-ant-gev-panw-pep-draw-downgrades/cN3G6h1RaXr?.tsrc=rss",
+      "etiquettes": [
+        "analystes"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "PG"
+      ],
+      "heure": "2026-12-31T07:50:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Procter & Gamble Is the Top Consumer Stock in Vanguard's High Dividend Yield ETF. Is It a Buy for 2027?",
+      "lien": "https://www.fool.com/investing/2026/12/31/procter-and-gamble-is-the-top-consumer-stock-in-vanguard-s-high-dividend-yield-etf-is-it-a-buy-for-2027/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "MCD"
+      ],
+      "heure": "2026-12-31T06:55:04+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Sweetgreen Nearly Doubles In 2026 After Surviving Cyclospora Panic, Leaving MCD, CMG Behind",
+      "lien": "https://stocktwits.com/news-articles/markets/equity/sweetgreen-nearly-doubles-in-2026-after-surviving-cyclospora-panic-leaving-mcd-cmg-behind/cN3GUZfRaX8?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MSFT"
+      ],
+      "heure": "2026-12-31T05:29:48+00:00",
+      "source": "Yahoo Finance",
+      "titre": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
+      "lien": "https://stocktwits.com/news-articles/markets/equity/iren-ceo-touts-microsoft-nvidia-wins-bitcoin-mining-era-winds-down-investors-worried/cN3GwOMRaXj?.tsrc=rss",
+      "etiquettes": [
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "MSFT"
+      ],
+      "heure": "2026-12-31T04:43:31+00:00",
+      "source": "Yahoo Finance",
+      "titre": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
+      "lien": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "GOOGL",
+        "META"
+      ],
+      "heure": "2026-12-31T04:18:34+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Google to Appeal as California’s Crackdown on Addictive Social Media Features Clears Legal Hurdle: Report (UPDATED)",
+      "lien": "https://finance.yahoo.com/media-advertising/articles/google-appeal-california-crackdown-addictive-041834230.html?.tsrc=rss",
+      "etiquettes": [
+        "justice"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL",
+        "MSFT"
+      ],
+      "heure": "2026-12-31T04:09:37+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap",
+      "lien": "https://stocktwits.com/news-articles/markets/equity/dan-ives-msft-700-stock-rough-2026-probably-most-underestimated-large-cap/cN3GuI2RaXg?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-31T02:49:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "CRWV Stock Heads For December Win — CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push",
+      "lien": "https://stocktwits.com/news-articles/markets/equity/crwv-stock-december-win-coreweave-credit-spread-sinks-year-end-liquidity-push/cN3GrbiRaXB?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-31T02:03:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Why AI hardware wins or loses before customers ever use it",
+      "lien": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "META"
+      ],
+      "heure": "2026-12-31T01:30:04+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Americans Are Spending Billions on AI Subscriptions — But Most Still Aren't Paying for ChatGPT, Gemini or Claude",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/americans-spending-billions-ai-subscriptions-013004631.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO"
+      ],
+      "heure": "2026-12-31T00:30:04+00:00",
+      "source": "Yahoo Finance",
+      "titre": "3 Market-Beating Dividend Kings That Could Have Another Strong Year Ahead",
+      "lien": "https://www.barchart.com/story/news/9486680/3-market-beating-dividend-kings-that-could-have-another-strong-year-ahead?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-31T00:07:19+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
+      "lien": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-30T23:51:20+00:00",
+      "source": "Yahoo Finance",
+      "titre": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
+      "lien": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-30T23:11:31+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-30T22:51:11+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Your Apple iPhone upgrade may soon get more expensive",
+      "lien": "https://www.thestreet.com/investing/stocks/apple-iphone-upgrade-more-expensive-paying-samsung-more-for-mobile-dram-chips?.tsrc=rss",
+      "etiquettes": [
+        "analystes"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-30T22:47:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "J&J's costly baby powder battle reaches a major turning point",
+      "lien": "https://www.thestreet.com/investing/stocks/jnj-johnson-johnson-moves-ahead-with-5-5-billion-talc-settlement-after-securing-broad-plaintiff-support?.tsrc=rss",
+      "etiquettes": [
+        "rachat/fusion"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "MCD",
+        "PEP"
+      ],
+      "heure": "2026-12-30T22:44:01+00:00",
+      "source": "Yahoo Finance",
+      "titre": "McDonald's vs. PepsiCo: Which Iconic Consumer Stock Is a Better Buy for 2027?",
+      "lien": "https://www.fool.com/coverage/better-buy/2026/12/30/mcdonald-s-vs-pepsico-which-iconic-consumer-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "PEP"
+      ],
+      "heure": "2026-12-30T21:50:04+00:00",
+      "source": "Yahoo Finance",
+      "titre": "PepsiCo (PEP) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-sees-more-significant-215004729.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP"
+      ],
+      "heure": "2026-12-30T21:50:03+00:00",
+      "source": "Yahoo Finance",
+      "titre": "American Express (AXP) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-sees-more-215003671.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP"
+      ],
+      "heure": "2026-12-30T21:30:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price?",
+      "lien": "https://247wallst.com/investing/cryptocurrency/2026/12/30/have-ripples-biggest-partnership-announcements-historically-lifted-xrps-price/?.tsrc=rss",
+      "etiquettes": [
+        "résultats",
+        "rachat/fusion"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-30T20:37:15+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Enterprise Products or Johnson & Johnson: The One Dividend Stock I’d Hold for the Next 20 Years",
+      "lien": "https://www.tikr.com/blog/enterprise-products-or-johnson-johnson-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261230-6fj54q4g&.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AAPL"
+      ],
+      "heure": "2026-12-30T20:30:55+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
+      "lien": "https://www.trefis.com/stock/spy/articles/638875/money-mistakes-are-rarest-at-53-how-do-you-stay-sharp/2026-12-30?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO",
+        "PG"
+      ],
+      "heure": "2026-12-30T20:20:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "The S&P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These.",
+      "lien": "https://www.fool.com/investing/2026/12/30/the-sp-500-and-dow-are-flirting-with-a-correction-3-blue-chip-stocks-built-for-times-like-these/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-30T20:19:14+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Moderna Stock (MRNA): Here’s Why BofA and UBS Remain Cautious",
+      "lien": "https://finance.yahoo.com/healthcare/articles/moderna-stock-mrna-why-bofa-201914240.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "PG"
+      ],
+      "heure": "2026-12-30T20:17:26+00:00",
+      "source": "Yahoo Finance",
+      "titre": "This Dividend King Is Up Nearly 24% in 2026 but Its Latest Dividend Raise Was Less Than 2%",
+      "lien": "https://247wallst.com/investing/2026/12/30/this-dividend-king-is-up-nearly-24-in-2026-but-its-latest-dividend-raise-was-less-than-2/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP",
+        "KO"
+      ],
+      "heure": "2026-12-30T19:38:12+00:00",
+      "source": "Yahoo Finance",
+      "titre": "5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-warren-buffett-final-193812791.html?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions",
+        "dirigeants"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-30T19:15:27+00:00",
+      "source": "Yahoo Finance",
+      "titre": "The Final Frontier: Bank of America Says Buy These 2 Space Stocks",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/final-frontier-bank-america-says-191527360.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-30T18:53:32+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027?",
+      "lien": "https://247wallst.com/investing/2026/12/30/oklo-is-down-5-today-and-73-this-year-as-nuscale-and-other-nuclear-stocks-slide-can-oklo-stock-hit-25-by-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-30T18:45:05+00:00",
+      "source": "Yahoo Finance",
+      "titre": "A Bank Of America Recovery Once Took 13 Years",
+      "lien": "https://www.trefis.com/stock/bac/articles/640401/a-bank-of-america-recovery-once-took-13-years/2026-12-30?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-30T18:32:52+00:00",
+      "source": "Yahoo Finance",
+      "titre": "J&J Will Start Paying $3 Billion in Talc Claims in Early 2027",
+      "lien": "https://247wallst.com/investing/2026/12/30/jj-will-start-paying-3-billion-in-talc-claims-in-early-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO",
+        "PEP"
+      ],
+      "heure": "2026-12-30T17:20:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "How to Build a $100-a-Month Dividend Portfolio in 2027 With 3 Stocks That Pay Quarterly",
+      "lien": "https://www.fool.com/investing/2026/12/30/how-to-build-a-usd100-a-month-dividend-portfolio-in-2027-with-3-stocks-that-pay-quarterly/?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "MCD"
+      ],
+      "heure": "2026-12-30T16:18:38+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Lululemon Athletica vs. McDonald's: Which Company Has the Superior Revenue Trend?",
+      "lien": "https://www.fool.com/coverage/charts/2026/12/30/lululemon-athletica-vs-mcdonald-s-which-company-has-the-superior-revenue-trend/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-30T16:12:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "FRN Variable Rate Fix",
+      "lien": "https://finance.yahoo.com/markets/options/articles/frn-variable-rate-fix-161200679.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-30T16:10:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Chip stocks face further 10% to 15% downside as BofA warns of slowing AI spending",
+      "lien": "https://www.proactiveinvestors.com/companies/news/1104149/chip-stocks-face-further-10-to-15-downside-as-bofa-warns-of-slowing-ai-spending-1104149.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-30T15:54:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "3 Dividend Pharma Stocks for 2027 With Income and Pipeline Potential",
+      "lien": "https://finance.yahoo.com/healthcare/articles/3-dividend-pharma-stocks-2027-155400656.html?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "JNJ"
+      ],
+      "heure": "2026-12-30T15:40:51+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Johnson & Johnson Moves Ahead With $5.5 Billion Talc Settlement",
+      "lien": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-moves-ahead-5-154051588.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-30T15:34:39+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Morgan Stanley Says Oracle Would Crack First if AI Spending Stops. Our Model Still Sees 44% Upside",
+      "lien": "https://247wallst.com/investing/2026/12/30/morgan-stanley-says-oracle-would-crack-first-if-ai-spending-stops-our-model-still-sees-44-upside/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "PEP"
+      ],
+      "heure": "2026-12-30T14:55:02+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Lululemon Athletica vs. PepsiCo: Which Stock Is a Better Buy for 2027?",
+      "lien": "https://www.fool.com/coverage/better-buy/2026/12/30/lululemon-athletica-vs-pepsico-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO",
+        "PG"
+      ],
+      "heure": "2026-12-30T14:50:34+00:00",
+      "source": "Yahoo Finance",
+      "titre": "SCHD And Social Security: A Couple Owes $350 In Tax, The Survivor $6,729. Move Money To A Roth Now?",
+      "lien": "https://www.trefis.com/stock/schd/articles/638526/schd-and-social-security-a-couple-owes-350-in-tax-the-survivor-6-729-move-money-to-a-roth/2026-12-30?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "AXP"
+      ],
+      "heure": "2026-12-30T14:30:38+00:00",
+      "source": "Yahoo Finance",
+      "titre": "$100,000 In American Express Became $474,000 In A Decade",
+      "lien": "https://www.trefis.com/stock/axp/articles/640367/100-000-in-american-express-became-474-000-over-10-years/2026-12-30?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "MCD"
+      ],
+      "heure": "2026-12-30T14:25:24+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Is McDonald's Stock A Safe Investment?",
+      "lien": "https://www.trefis.com/stock/mcd/articles/640341/is-mcdonald-s-stock-a-safe-investment/2026-12-30?.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    },
+    {
+      "actions": [
+        "BAC"
+      ],
+      "heure": "2026-12-30T14:10:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Can USB's Payments Overhaul Drive Stronger Fee Revenue Growth in 2027?",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/usbs-payments-overhaul-drive-stronger-141000804.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "MCD"
+      ],
+      "heure": "2026-12-30T14:07:00+00:00",
+      "source": "Yahoo Finance",
+      "titre": "Can McDonald's 2.5X Loyalty Visit Growth Sustain Customer Spending?",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-2-5x-loyalty-visit-140700648.html?.tsrc=rss",
+      "etiquettes": [],
+      "important": false
+    },
+    {
+      "actions": [
+        "KO",
+        "PG"
+      ],
+      "heure": "2026-12-30T13:52:05+00:00",
+      "source": "Yahoo Finance",
+      "titre": "A $1.3 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+      "lien": "https://www.tikr.com/blog/a-1-3-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261230-4hfj3gp4&.tsrc=rss",
+      "etiquettes": [
+        "dividende/rachat d'actions"
+      ],
+      "important": false
+    }
+  ],
+  "titre": "Point du matin — 31/12/2026",
+  "date": "2026-12-31",
+  "genere": "2026-12-31T14:55:47+00:00",
+  "notes": []
+}
